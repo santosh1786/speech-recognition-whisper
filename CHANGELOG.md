@@ -1,1 +1,2 @@
 - 2022-08-03: Update dependencies
+- 2022-07-31: Improve error handling
